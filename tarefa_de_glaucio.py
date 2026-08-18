@@ -2,7 +2,7 @@ masculino = []
 feminino = []
 todas_as_alturas = []
 
-for i in range(3):
+for i in range(15):
     gen = input("Digite o seu gênero(masculino ou femino): ")
     if gen == "masculino":
         m = float(input("Digite sua altura: "))
